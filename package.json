@@ -1,0 +1,99 @@
+{
+  "name": "flutter-build-progress",
+  "displayName": "Flutter Build Progress",
+  "description": "Percent and ETA for flutter build and flutter run — in the status bar, for debug, profile and release. Learns how long your own builds take.",
+  "version": "0.1.0",
+  "publisher": "seymur-qasimov26",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seymur-qasimov26/vscode-flutter-build-progress"
+  },
+  "bugs": {
+    "url": "https://github.com/seymur-qasimov26/vscode-flutter-build-progress/issues"
+  },
+  "homepage": "https://github.com/seymur-qasimov26/vscode-flutter-build-progress#readme",
+  "engines": {
+    "vscode": "^1.93.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "flutter",
+    "dart",
+    "build",
+    "progress",
+    "eta",
+    "gradle",
+    "xcode"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "flutterBuildProgress.build",
+        "title": "Build with progress…",
+        "category": "Flutter Build Progress"
+      },
+      {
+        "command": "flutterBuildProgress.showHistory",
+        "title": "Show learned build times",
+        "category": "Flutter Build Progress"
+      },
+      {
+        "command": "flutterBuildProgress.clearHistory",
+        "title": "Clear learned build times",
+        "category": "Flutter Build Progress"
+      }
+    ],
+    "configuration": {
+      "title": "Flutter Build Progress",
+      "properties": {
+        "flutterBuildProgress.trackTerminal": {
+          "type": "boolean",
+          "default": true,
+          "description": "Track flutter build / flutter run commands typed into the integrated terminal (needs terminal shell integration)."
+        },
+        "flutterBuildProgress.trackDebugSessions": {
+          "type": "boolean",
+          "default": true,
+          "description": "Track launches started with Run / Debug (F5) through the Dart & Flutter extension."
+        },
+        "flutterBuildProgress.notification": {
+          "type": "string",
+          "enum": [
+            "progress",
+            "finish",
+            "off"
+          ],
+          "enumDescriptions": [
+            "A progress notification while a build runs, plus a message when it ends.",
+            "Only a message when a build ends.",
+            "Status bar only."
+          ],
+          "default": "progress",
+          "description": "Notifications for terminal builds (debug launches always use the status bar only)."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p .",
+    "watch": "tsc -w -p .",
+    "test": "tsc -p . && node --test test/*.test.mjs",
+    "vscode:prepublish": "tsc -p .",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "1.93.0",
+    "@vscode/vsce": "^3.6.0",
+    "typescript": "^5.6.0"
+  }
+}

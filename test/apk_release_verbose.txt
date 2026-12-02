@@ -1,0 +1,78 @@
+[        ] Running Gradle task 'assembleRelease'...
+[        ] > Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[+1997 ms] > Task :gradle:compileKotlin
+[        ] > Task :gradle:pluginDescriptors
+[        ] > Task :gradle:processResources
+[+1706 ms] > Task :gradle:compileKotlin
+[        ] > Task :gradle:compileJava NO-SOURCE
+[        ] > Task :gradle:compileGroovy NO-SOURCE
+[        ] > Task :gradle:classes
+[        ] > Task :gradle:jar
+[        ] > Task :app:ReleaseMinSdkCheck
+[ +704 ms] > Task :app:buildKotlinToolingMetadata
+[        ] > Task :app:validateCompileSdkVersion
+[        ] > Task :app:preBuild
+[   +3 ms] > Task :app:preReleaseBuild
+[+1987 ms] > Task :app:checkReleaseDuplicateClasses
+[        ] > Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[  +85 ms] > Task :app:generateReleaseResources
+[ +797 ms] > Task :app:packageReleaseResources
+[+1586 ms] > Task :app:processReleaseNavigationResources
+[+5901 ms] > Task :app:parseReleaseLocalResources
+[ +100 ms] > Task :app:javaPreCompileRelease
+[ +195 ms] > Task :app:mergeReleaseArtProfile
+[   +4 ms] > Task :app:mapReleaseSourceSetPaths
+[        ] > Task :app:checkReleaseAarMetadata
+[        ] > Task :app:compileReleaseNavigationResources
+[ +281 ms] > Task :app:generateReleaseRFile
+[+1705 ms] > Task :app:mergeReleaseResources
+[ +703 ms] > Task :app:mergeReleaseResources
+[+1197 ms] > Task :app:compileReleaseKotlin
+[        ] > Task :app:createReleaseCompatibleScreenManifests
+[        ] > Task :app:extractDeepLinksRelease
+[ +199 ms] > Task :app:processReleaseMainManifest
+[        ] > Task :app:outputReleaseAppLinkSettings
+[  +64 ms] > Task :app:processReleaseManifest
+[        ] > Task :app:extractProguardFiles
+[        ] > Task :app:mergeReleaseStartupProfile
+[+1406 ms] > Task :app:compileReleaseKotlin
+[  +96 ms] > Task :app:processReleaseManifestForPackage
+[+10902 ms] > Task :app:compileFlutterBuildRelease
+[+1981 ms] > Task :app:compileReleaseJavaWithJavac
+[        ] > Task :app:processReleaseJavaRes
+[+1999 ms] > Task :app:mergeReleaseJavaResource
+[        ] > Task :app:generateReleaseAssets UP-TO-DATE
+[ +103 ms] > Task :app:mergeReleaseAssets
+[        ] > Task :app:copyFlutterAssetsRelease
+[        ] > Task :app:compressReleaseAssets
+[ +183 ms] > Task :app:extractReleaseVersionControlInfo
+[ +103 ms] > Task :app:processReleaseResources
+[+1072 ms] > Task :app:generateReleaseLintVitalReportModel
+[        ] > Task :app:mergeReleaseGeneratedProguardFiles
+[ +102 ms] > Task :app:expandReleaseArtProfileWildcards
+[+1896 ms] > Task :app:lintVitalAnalyzeRelease
+[+1078 ms] > Task :app:lintVitalAnalyzeRelease
+[ +604 ms] > Task :app:collectReleaseDependencies
+[        ] > Task :app:minifyReleaseWithR8
+[  +75 ms] > Task :app:sdkReleaseDependencyData
+[ +100 ms] > Task :app:copyJniLibsflutterBuildRelease
+[        ] > Task :app:mergeReleaseJniLibFolders
+[        ] > Task :app:validateSigningRelease
+[        ] > Task :app:writeReleaseAppMetadata
+[  +96 ms] > Task :app:writeReleaseSigningConfigVersions
+[ +101 ms] > Task :app:mergeReleaseNativeLibs
+[        ] > Task :app:minifyReleaseWithR8
+[ +573 ms] > Task :app:stripReleaseDebugSymbols
+[ +489 ms] > Task :app:extractReleaseNativeSymbolTables
+[        ] > Task :app:lintVitalReportRelease
+[        ] > Task :app:lintVitalRelease
+[+1904 ms] > Task :app:mergeReleaseNativeDebugMetadata
+[  +96 ms] > Task :app:convertShrunkResourcesToBinaryRelease
+[        ] > Task :app:compileReleaseArtProfile
+[        ] > Task :app:optimizeReleaseResources
+[+1099 ms] > Task :app:packageRelease
+[  +91 ms] > Task :app:copyFlutterApksRelease
+[        ] > Task :app:createReleaseApkListingFileRedirect
+[        ] > Task :app:assembleRelease
+[ +578 ms] Running Gradle task 'assembleRelease'... (completed in 227.1s)
+[ +353 ms] ✓ Built build/app/outputs/flutter-apk/app-release.apk (42.0MB)
