@@ -61,3 +61,8 @@ Everything stays on your machine. The extension reads build output locally and w
 ## License
 
 MIT
+
+
+## Author
+
+Created with ❤️ by [Seymur Qasimov](https://github.com/seymur-qasimov26)
